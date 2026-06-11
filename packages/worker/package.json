@@ -59,7 +59,7 @@
     "koa-session": "5.13.1",
     "koa-static": "5.0.0",
     "koa-useragent": "^4.1.0",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "marked": "^15.0.11",
     "node-fetch": "2.6.7",
     "nodemailer": "6.9.9",
@@ -68,7 +68,7 @@
     "pouchdb": "7.3.0",
     "pouchdb-all-dbs": "1.1.1",
     "server-destroy": "1.0.1",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "yaml": "^2.8.0"
   },
   "devDependencies": {
